@@ -59,7 +59,7 @@ WRONG (v1, v2 - manual SVG code):
 
 CORRECT (v4 - reference external SVG file):
 
-    <img src="q1_drawing.svg" alt="שרטוט שאלה 1">
+    <img src="q1_drawing.svg" alt="Question 1 diagram">
 
 This way, the HTML simply DISPLAYS the exact original figure without
 any modification or approximation.
